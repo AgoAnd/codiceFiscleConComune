@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Codice Fiscale</title>
+</head>
+<body>
+    <h1>Codice Fiscale</h1>
+    
+    <label>Nome:</label> <input type="text" id="n">
+    <br>
+    <label>Cognome:</label> <input type="text" id="c">
+    <br>
+    
+    <label>Sesso:</label> 
+    <input type="radio" value="m" name="sesso" checked> Maschio
+    <input type="radio" value="f" name="sesso"> Femmina
+    <br>
+
+    <label>Luogo di nascita:</label>
+    <input type="file" id="input_file" onchange="showFile(this)">
+    <br>
+    <select id="mySelect" size="8" style="width: 200px;">
+        <option>PAESE</option>
+    </select>
+    <input type="text" id="out" readonly>
+    <br>
+
+    <label>Data di Nascita:</label> <input type="date" id="data">
+    <br>
+    <button onclick="esegui()">Calcola</button> 
+    <br>
+    <hr>
+    <label>Codice Fiscale</label>
+    <input type="text" id="risultato" readonly style="width: 200px; font-weight: bold;">
+
+    <script src="code.js"></script>
+</body>
+</html>
